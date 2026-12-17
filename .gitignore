@@ -1,0 +1,8 @@
+﻿build/
+**/build/
+.git_eski_yedek/
+*.bin
+*.elf
+sdkconfig.old
+.DS_Store
+Thumbs.db
